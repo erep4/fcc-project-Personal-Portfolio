@@ -1,0 +1,124 @@
+:root {
+  --nav-color: rgb(30, 38, 86);
+  --nav-height: 60px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+#navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+  background: var(--nav-color);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.4);
+  z-index: 10;
+  margin-bottom: 0;
+}
+
+#navbar a {
+  margin-right: 5%;
+  color: white;
+}
+
+a {
+  font-size: 1.5em;
+  text-decoration: none;
+  color: black;
+}
+div {
+  margin-bottom: 5vh;
+}
+
+#welcome-section {
+  display: flex;
+  align-items: center;
+  background-color: rgb(62, 49, 58);
+  height: 100vh;
+  text-align: center;
+}
+
+h1 {
+  width: 100%;
+  margin: 50% auto;
+  font-size: 2.5em;
+}
+
+h2 {
+  font-size: 2em;
+}
+
+section {
+  height: 100vh;
+}
+
+#project-section {
+  background-color: rgb(248, 229, 229);
+  text-align: center;
+  padding-top: 5vh;
+}
+
+.project-tile {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 15vh;
+}
+.project-tile a img {
+  margin: 0 auto 5vh;
+  height: 250px;
+  width: 250px;
+}
+
+img {
+  height: 250px;
+  width: 250px;
+  display: flex;
+  margin: 0 auto 5vh;
+}
+
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(62, 49, 58);
+  height: 100vh;
+  text-align: center;
+}
+
+#contact div a img {
+  display: flex;
+  margin: 5vh auto;
+  height: auto;
+  width: 20%;
+}
+
+#contact div a svg {
+  display: flex;
+  margin: 10vh auto;
+  height: auto;
+  width: 80%;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 16px;
+  }
+  h2 {
+    font-size: 14px;
+  }
+  p,
+  a {
+    font-size: 12px;
+  }
+}
