@@ -28,12 +28,18 @@
 #navbar a {
   margin-right: 5%;
   color: white;
+  
 }
 
 a {
   font-size: 1.5em;
   text-decoration: none;
   color: black;
+
+}
+
+a:hover {
+  transform: scale(1.1);
 }
 div {
   margin-bottom: 5vh;
